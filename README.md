@@ -720,6 +720,7 @@ The attributes within a block can be specified in any order. There are the scala
 
     {
         produktanbieter: Produktanbieter
+        produktbezeichnung: String
         schlussrate: Euro
     }
 
